@@ -1,8 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <img src="./assets/hero-light.svg" alt="Priyanshu Barai — Software Developer, Project Manager, Open Source Enthusiast" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
+  <img alt="priyanshubarai's GitHub profile" src="./assets/dark_mode.svg" />
 </picture>
 
 <br/>
