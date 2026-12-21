@@ -9,8 +9,8 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&lines=Building+scalable+full-stack+apps;Solving+algorithmic+problems+in+C%2B%2B;Exploring+the+open-source+ecosystem;Learning+everyday+%3A%29&color=9CCBFA" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&lines=Building+scalable+full-stack+apps;Solving+algorithmic+problems+in+C%2B%2B;Exploring+the+open-source+ecosystem;Learning+everyday+%3A%29&color=1D5FA8" alt="Typing animation: building scalable full-stack apps, solving algorithmic problems, exploring open source" width="720" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&lines=Building+scalable+full-stack+apps;Solving+algorithmic+problems+in+Java;Exploring+the+open-source+ecosystem;Learning+everyday+%3A%29&color=9CCBFA" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&center=true&vCenter=true&width=720&lines=Building+scalable+full-stack+apps;Solving+algorithmic+problems+in+Java;Exploring+the+open-source+ecosystem;Learning+everyday+%3A%29&color=1D5FA8" alt="Typing animation: building scalable full-stack apps, solving algorithmic problems, exploring open source" width="720" />
 </picture>
 
 </div>
